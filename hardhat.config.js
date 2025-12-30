@@ -9,7 +9,11 @@ module.exports = {
         compilerSource: 'npm',
     },
     networks: {
+        geth: {
+            url: "http://127.0.0.1:8646"
+        },
         hardhat: {
+
             polkadot: {
                 target: "evm"
             },
